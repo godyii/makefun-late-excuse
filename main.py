@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = 'My GPS said "recalculating" so many times I assumed we were both lost and stopped to comfort it.'
+ENTRY = "Sorry I'm late - my elevator stopped at every floor to introduce me to neighbours I now owe small talk."
 
 def main() -> None:
     out = Path("/output")
